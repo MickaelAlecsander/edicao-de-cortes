@@ -223,7 +223,9 @@ A animação toma a tela inteira, por cima do Raul, e a voz segue.
   dono: "no gancho ele aparece. E depois fica mais tempo da animação ocupando a tela inteira do que de fato ele
   aparecendo… animação de 15 a 30 segundos, depois volta ele de 5 a 10 segundos". O 1º foi o C90 (1:04): gancho 0–9,5 ·
   tela cheia 9,5–28,6 · Raul inteiro 28,6–31,0 · dividido 31,0–34,9 · tela cheia 35,4–56,1 · Raul inteiro 56,1–58,6 · dividido até 64,3.
-- **Depois de cada tela cheia, o Raul na TELA INTEIRA por 2–3 s**, e só então a tela dividida ("o Raul aparece por
+- **Depois de CADA tela cheia, o Raul na TELA INTEIRA por 2–4 s, sem exceção** (reforçado em 05/11/2026: a passagem sumiu
+  por 25 vídeos sem ninguém pedir, e o dono liga a volta da recompensa Adicional a ela: "não podemos perder essa dinâmica"),
+  e só então a tela dividida ("o Raul aparece por
   completo por uns 2, 3 segundos. E aí já corta para ele aparecendo apenas na outra metade… não deixar cara de coisa feita
   em massa"). As passagens, todas com papel descendo: a tela cheia desce do alto como cortina (`telaCheiaI(n, t0, t1)`);
   no fim ela continua descendo e revela o Raul inteiro; a folha de cima desce e empurra o Raul de volta para a metade de
