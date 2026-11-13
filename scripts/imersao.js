@@ -176,8 +176,11 @@
         function raulCheio(tA, tB, dx = 72, legY = 0) {
           tl.set("#topo", { y: -990 }, tA - 0.02);
           tl.set("#rasgo", { y: -990, autoAlpha: 0 }, tA - 0.02);
-          tl.set("#raul-janela", { y: -960, x: dx, scale: 2, transformOrigin: "50% 0%" }, tA - 0.02);
-          tl.fromTo("#raul-janela", { scale: 2.14 }, { scale: 2, duration: 1.0, ease: "power2.out", immediateRender: false }, tA);
+          // com o #raul-cheio-cam por cima, a janela de trás fica na MESMA escala dele (1/k), não 2×: senão, na descida, as
+          // duas camadas mostram o Raul em tamanhos diferentes (faixa de cabelo no alto e um Raul pequeno dentro do grande)
+          const rc0 = document.getElementById("raul-cheio-cam"), SJ = rc0 ? 1 / +rc0.dataset.k : 2;
+          tl.set("#raul-janela", { y: -960, x: dx, scale: SJ, transformOrigin: "50% 0%" }, tA - 0.02);
+          tl.fromTo("#raul-janela", { scale: SJ * 1.07 }, { scale: SJ, duration: 1.0, ease: "power2.out", immediateRender: false }, tA);
           tl.set("#rasgo", { autoAlpha: 1 }, tB);
           tl.to(["#topo", "#rasgo"], { y: 0, duration: 0.55, ease: "power3.inOut" }, tB);
           tl.to("#raul-janela", { y: 0, x: 0, scale: 1, duration: 0.55, ease: "power3.inOut" }, tB);
