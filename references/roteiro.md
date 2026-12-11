@@ -75,6 +75,14 @@ Um trecho só vira corte quando passa nos quatro testes:
 
 - **É a frase que contextualiza o tema E é a mais forte**, mesmo vinda do meio ou do fim do vídeo (C21 e C22: o fecho virou
   o gancho; C49: a "legítima defesa").
+- **A tese na lata, em até 5–8 s (regra de 11/12, C249).** O espectador desatento tem que entender NA HORA o que é,
+  qual a RELAÇÃO entre as coisas e por que deve se revoltar. Se o corte compara A × B (cortar privilégio de político ×
+  cortar o social do povo), a comparação é DITA no começo, com as duas pontas, numa fala do Raul ou no grito/manchete
+  da metade de cima. Exemplos soltos (supersalário, pensão, segurança de ex-presidente) sem dizer "em vez de cortar do
+  povo, corta isso" deixam o vídeo subjetivo. Por quê: no C249 o dono "só foi entender lá pelos 30 segundos"; era o de
+  mais potencial e ficou confuso, ninguém compartilha o que não entendeu. Teste: alguém que viu só os 8 primeiros
+  segundos, sem som, consegue dizer em uma frase do que o vídeo reclama? Se não, reordene os blocos (a frase que
+  amarra vem primeiro) ou ponha a relação no grito e na capa. Nada de subjetivo, nada de o espectador ter que deduzir.
 - **Curta:** até ~11 palavras, cabe em 3 s, nomeia o assunto e abre uma pergunta que só o vídeo responde.
 - **Direta, nada de enigma.** Por quê: no C09 o gancho do cozinheiro saiu ("enigmático, poético demais") e a metáfora foi
   para depois; no C44 o "Pô, é uma merda…" saiu porque não dizia o tema.
@@ -333,6 +341,7 @@ alíquota tem dois números seguidos e foi para o último bloco.
 ## Checklist antes de mandar o roteiro
 
 - [ ] Quatro testes, tom e janela do dia; linha da história; 3 ou 4 raciocínios fechados ("quem? do quê? por quê?").
+- [ ] Teste dos 8 s: só com o começo, alguém desatento diz em uma frase do que o vídeo reclama e qual a relação (C249).
 - [ ] Gancho em até 5 s, com tema e força, sem pergunta na frente; ordem pela força; 2ª frase sem aula; nada de cara de fim
   nem número técnico no meio; fecho em sentença.
 - [ ] Texto completo conferido no ouvido, sem "…" nem [SAI]; palavrão censurado; todas as pontas com pausa real.
