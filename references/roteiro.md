@@ -125,7 +125,7 @@ relevante esse início ser bom." No C68, o fecho foi para logo depois do gancho 
 
 - **De 1 a 2 minutos.** Abaixo de 1 min o programa de recompensas do TikTok não paga (o canal foi monetizado em 05/10).
   Passe de 1:00 com folga (1:05 ou mais), acrescentando mais um raciocínio completo, nunca enchimento.
-- **De preferência de 1:30 a 2:00, quando o conteúdo sustenta** (06/10), sem penalizar um 1:0x bom.
+- **Duração de 1:40 a 2:20** (13/12/2026: "fazer vídeos entre 1:40 e 2:20… tem que ficar top… virais"). Nunca encher com fala fraca para chegar lá: se o trecho não sustenta, buscar mais fala boa do mesmo tema ou trocar de trecho.
 - **2 minutos é teto, não meta:** nada de ocupar os 2 minutos (no C09, o vídeo caiu de 1:56 para cerca de 1 min). Só entra
   o importante, o popular e o viralizável. Menos de 1 min, só com short ou Reel curto que entra inteiro.
 - **Acima de 2 min, só quando a história segura** (C28 2:05, C84 2:05, C82 2:59). O que muda: 4 telas cheias em vez de 3
